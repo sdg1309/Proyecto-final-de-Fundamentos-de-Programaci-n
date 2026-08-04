@@ -1,7 +1,7 @@
 # Sistema de Reservas de Viajes Espaciales
 
 Proyecto final de **Fundamentos de Programación**  
-Universidad EAFIT
+Universidad EAFIT semestre 2026 - 1.
 
 ---
 
